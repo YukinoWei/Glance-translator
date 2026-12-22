@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "theme": "light",
+  "translation_mode": "both",
+  "auto_select_translate": true,
+  "target_language": "auto",
+  "capture_mode": "auto",
+  "hover_delay_ms": 320,
+  "hover_show_source": true,
+  "clipboard_listen": false,
+  "parallel_translate": false,
+  "minimize_to_tray": true,
+  "font_size": 15,
+  "timeout_sec": 20.0,
+  "max_source_chars": 1200,
+  "custom_prompt": "",
+  "hotkeys": {
+    "hover_toggle": "Alt+Q",
+    "selection_translate": "Alt+D",
+    "screenshot_translate": "Alt+S",
+    "input_translate": "Alt+I"
+  },
+  "active_service_id": "",
+  "services": []
+}

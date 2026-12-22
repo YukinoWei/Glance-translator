@@ -1,0 +1,35 @@
+# UTF-8
+#
+# Windows PE Version Info for Glance.exe v1.0.0
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3F,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0),
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          "080404B0",
+          [
+            StringStruct("CompanyName", "Glance"),
+            StringStruct("FileDescription", "Glance（瞬译）— 瑞士极简 Windows 实时大模型翻译工具"),
+            StringStruct("FileVersion", "1.0.0.0"),
+            StringStruct("InternalName", "Glance"),
+            StringStruct("LegalCopyright", "Copyright (c) 2026 Glance Contributors (MIT License)"),
+            StringStruct("OriginalFilename", "Glance.exe"),
+            StringStruct("ProductName", "Glance"),
+            StringStruct("ProductVersion", "1.0.0"),
+          ],
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct("Translation", [0x0804, 1200, 0x0409, 1200])]),
+  ],
+)
